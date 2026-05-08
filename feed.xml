@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Locksmith Knights Raleigh - Key Duplication News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest key duplication news and tips from Locksmith Knights Raleigh in Raleigh, NC.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 08 May 2026 14:43:15 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>info@locksmithknights.com (Locksmith Knights Raleigh)</managingEditor>
+    <webMaster>info@locksmithknights.com (Locksmith Knights Raleigh)</webMaster>
+    
+  </channel>
+</rss>
